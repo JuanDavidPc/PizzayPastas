@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Eventos y Reservas</title>
+
+  <!-- CONECTADO AL MISMO CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- FUENTES -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+
+  <header class="header">
+
+    <div class="logo">
+      <!-- LOGO -->
+      <img src="img/logo.png" alt="Logo">
+    </div>
+
+    <nav class="navbar">
+      <a href="index.html">Inicio</a>
+      <a href="platos.html">Platos</a>
+      <a href="eventos.html" class="active">Eventos y Reservas</a>
+      <a href="brunch.html">Brunch</a>
+      <a href="nosotros.html">Nosotros</a>
+    </nav>
+
+  </header>
+
+  <!-- ================= TITULO ================= -->
+
+  <section class="event-title">
+
+    <h1>Eventos y Reservas</h1>
+
+    <p>
+      Celebra tus momentos especiales con nosotros
+    </p>
+
+  </section>
+
+  <!-- ================= TIPOS EVENTOS ================= -->
+
+  <section class="events-section">
+
+    <h2>Tipos de Eventos</h2>
+
+    <div class="event-cards">
+
+      <!-- CARD 1 -->
+      <div class="event-card">
+
+        <!-- IMAGEN -->
+        <img src="img/Cumple.jpg" alt="Evento">
+
+        <div class="event-content">
+
+          <h3>Celebraciones Privadas</h3>
+
+          <p>
+            Cumpleaños, aniversarios y reuniones familiares.
+          </p>
+
+          <ul>
+            <li>✔ Salón privado</li>
+            <li>✔ Menú personalizado</li>
+            <li>✔ Decoración incluida</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="event-card">
+
+        <img src="img/pareja.jpg" alt="Evento">
+
+        <div class="event-content">
+
+          <h3>Fecha especial</h3>
+
+          <p>
+            
+          </p>
+
+          <ul>
+            <li>✔ Decoracion a su gusto</li>
+            <li>✔ Menu especial</li>
+            <li>✔ Vino</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="event-card">
+
+        <img src="img/Brunch.jpg" alt="Evento">
+
+        <div class="event-content">
+
+          <h3>Brunch</h3>
+
+          <p>
+            Reserva ahora y no te pierdas del delicioso Brunch.
+          </p>
+
+          <ul>
+            <li>✔ "All you can eat"</li>
+            <li>✔ 38k</li>
+            <li>✔ Dos domingos al mes</li>
+          </ul>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FORMULARIO ================= -->
+
+  <section class="reservation-section">
+
+    <h2>Formulario de Reserva</h2>
+
+    <form class="reservation-form">
+
+      <div class="form-group">
+        <label>Nombre Completo *</label>
+        <input type="text">
+      </div>
+
+      <div class="form-group">
+        <label>Email *</label>
+        <input type="email">
+      </div>
+
+      <div class="form-group">
+        <label>Teléfono *</label>
+        <input type="text">
+      </div>
+
+      <div class="form-group">
+        <label>Tipo de Evento *</label>
+        <input type="text">
+      </div>
+
+      <div class="form-group">
+        <label>Fecha *</label>
+        <input type="date">
+      </div>
+
+      <div class="form-group">
+        <label>Hora *</label>
+        <input type="time">
+      </div>
+
+      <div class="form-group full-width">
+        <label>Número de Personas *</label>
+        <input type="number">
+      </div>
+
+      <div class="form-group full-width">
+        <label>Mensaje Adicional</label>
+        <textarea placeholder="Alergias, preferencias de mesa, solicitudes especiales..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">
+        Reservar
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- ================= INFO CONTACTO ================= -->
+
+  <section class="contact-info">
+
+    <div class="info-box">
+      <h3>📍</h3>
+      <p>Visítanos</p>
+      <span>+57 314 2762 219</span>
+    </div>
+
+    <div class="info-box">
+      <h3>✉</h3>
+      <p>Escríbenos</p>
+      <span>@pizzasypastaszipaquira</span>
+    </div>
+
+    <div class="info-box">
+      <h3>🕒</h3>
+      <p>Horario</p>
+      <span>Lunnes-sabo: 4:00 - 10:00 pm</span>
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <div class="footer-box">
+
+        <!-- AQUI VA TU LOGO -->
+        <img src="img/logo.png" alt="Logo" class="footer-logo">
+
+        <p>
+          Experiencia gastronómica italiana auténtica en el corazón de la ciudad.
+        </p>
+
+      </div>
+
+      <div class="footer-box">
+        <h4>Enlaces Rápidos</h4>
+
+        <a href="#">Inicio</a>
+        <a href="#">Platos</a>
+        <a href="#">Brunch</a>
+        <a href="#">Reservas</a>
+      </div>
+
+      <div class="footer-box">
+        <h4>Contacto</h4>
+
+        <p>📍 Cra 14A #1B-11 Zipaquirá</p>
+        <p>📞 +57 314 2762 219</p>
+        <p>@pizzasypastaszipaquira</p>
+      </div>
+
+      <div class="footer-box">
+        <h4>Horario</h4>
+
+        <p>Lunes - Sabado: 4:00 - 10:00</p>
+        <p>Dos domingo al mes Brunch "all you can eat"</p>
+
+        <div class="socials">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Whatsapp </a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Pizzas Y Pastas. Todos los derechos reservados.</p>
+    </div>
+
+  </footer>
+
+</body>
+</html>
